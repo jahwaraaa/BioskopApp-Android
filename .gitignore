@@ -1,0 +1,10 @@
+﻿.env
+*.exe
+*.dll
+node_modules/
+build/
+.gradle/
+venv/
+.venv/
+__pycache__/
+.history/
